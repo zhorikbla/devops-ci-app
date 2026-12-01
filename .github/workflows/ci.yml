@@ -137,7 +137,7 @@ jobs:
         working-directory: ansible
         run: |
           set -euo pipefail
-          ansible-playbook site.yml -e "app_tag=demo-broken-image-tag"
+          ansible-playbook site.yml -e "app_tag=${GITHUB_SHA}"
 
       - name: Check through Nginx
         env:
