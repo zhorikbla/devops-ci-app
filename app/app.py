@@ -18,7 +18,7 @@ def create_app():
         return jsonify(
             service="devops-ci-app",
             version="1.0.0",
-            status="broken",
+            status="running",
         )
 
     return application
